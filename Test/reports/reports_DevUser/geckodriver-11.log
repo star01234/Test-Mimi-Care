@@ -1,0 +1,2 @@
+1761033870831	geckodriver	INFO	Listening on 127.0.0.1:54830
+1761033873881	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "54831" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Admin\\AppData\\Local\\Temp\\rust_mozprofileWOwvGl"

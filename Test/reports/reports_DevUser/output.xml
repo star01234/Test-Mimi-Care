@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 6.0 (Python 3.13.5 on win32)" generated="20251021 15:05:47.183" rpa="false" schemaversion="3">
+<suite id="s1" name="Developer" source="D:\test-Project\Test\tests\Developer.robot">
+<kw name="Login To Application" library="keywords" type="SETUP">
+<arg>${USERNAME}</arg>
+<arg>${PASSWORD}</arg>
+<kw name="Open Browser" library="SeleniumLibrary">
+<arg>${LOGIN_URL}</arg>
+<arg>${Browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<msg timestamp="20251021 15:05:47.355" level="INFO">Opening browser 'Firefox' to base url 'https://mimi-caare-project.vercel.app/Signin'.</msg>
+<status status="PASS" starttime="20251021 15:05:47.355" endtime="20251021 15:05:53.349"/>
+</kw>
+<kw name="Maximize Browser Window" library="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" starttime="20251021 15:05:53.349" endtime="20251021 15:05:53.612"/>
+</kw>
+<kw name="Set Selenium Speed" library="SeleniumLibrary">
+<arg>${DELAY}</arg>
+<doc>Sets the delay that is waited after each Selenium command.</doc>
+<status status="PASS" starttime="20251021 15:05:53.613" endtime="20251021 15:05:53.613"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>xpath=//*[@id="SI-01"]</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20251021 15:05:53.614" level="INFO">Typing text 'g@gmail.com' into text field 'xpath=//*[@id="SI-01"]'.</msg>
+<status status="PASS" starttime="20251021 15:05:53.613" endtime="20251021 15:05:53.663"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>xpath=//*[@id="SI-02"]</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20251021 15:05:53.663" level="INFO">Typing text '123456' into text field 'xpath=//*[@id="SI-02"]'.</msg>
+<status status="PASS" starttime="20251021 15:05:53.663" endtime="20251021 15:05:53.678"/>
+</kw>
+<kw name="Click Button" library="SeleniumLibrary">
+<arg>xpath=//*[@id="root"]/div/main/div/div/div[1]/form/button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<msg timestamp="20251021 15:05:53.678" level="INFO">Clicking button 'xpath=//*[@id="root"]/div/main/div/div/div[1]/form/button'.</msg>
+<status status="PASS" starttime="20251021 15:05:53.678" endtime="20251021 15:05:53.757"/>
+</kw>
+<kw name="Wait Until Page Contains" library="SeleniumLibrary">
+<arg>MiMiCare</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" starttime="20251021 15:05:53.757" endtime="20251021 15:05:54.370"/>
+</kw>
+<status status="PASS" starttime="20251021 15:05:47.355" endtime="20251021 15:05:54.371"/>
+</kw>
+<test id="s1-t1" name="TC 6001 - การประเมินพัฒนาการเด็กสำเร็จ (ช่วงอายุแรกเกิด - 1 เดือน)" line="9">
+<kw name="Navigate To Developer Page" library="keywords">
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="Develoment-page"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20251021 15:05:54.374" level="INFO">Clicking element 'xpath=//*[@data-testid="Develoment-page"]'.</msg>
+<status status="PASS" starttime="20251021 15:05:54.374" endtime="20251021 15:05:55.295"/>
+</kw>
+<kw name="Wait Until Page Contains" library="SeleniumLibrary">
+<arg>ประเมินพัฒนาการ</arg>
+<arg>5s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" starttime="20251021 15:05:55.295" endtime="20251021 15:05:55.307"/>
+</kw>
+<status status="PASS" starttime="20251021 15:05:54.373" endtime="20251021 15:05:55.307"/>
+</kw>
+<kw name="Select Child" library="keywords">
+<kw name="Mouse Over" library="SeleniumLibrary">
+<arg>xpath=${dropdown-child}</arg>
+<doc>Simulates hovering the mouse over the element ``locator``.</doc>
+<msg timestamp="20251021 15:05:55.310" level="INFO">Simulating Mouse Over on element 'xpath=//*[@id="root"]/div/main/div/div/div[1]/div/div[1]/div'.</msg>
+<status status="PASS" starttime="20251021 15:05:55.309" endtime="20251021 15:05:55.590"/>
+</kw>
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>xpath=${namedropdown-child}</arg>
+<arg>5s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20251021 15:05:55.590" endtime="20251021 15:05:55.811"/>
+</kw>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>xpath=${namedropdown-child}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20251021 15:05:55.811" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/main/div/div/div[1]/div/div[1]/ul'.</msg>
+<status status="PASS" starttime="20251021 15:05:55.811" endtime="20251021 15:05:55.874"/>
+</kw>
+<status status="PASS" starttime="20251021 15:05:55.308" endtime="20251021 15:05:55.874"/>
+</kw>
+<kw name="Select Age" library="keywords">
+<kw name="Mouse Over" library="SeleniumLibrary">
+<arg>xpath=//div[contains(text(),"แรกเกิด - 1 เดือน")]</arg>
+<doc>Simulates hovering the mouse over the element ``locator``.</doc>
+<msg timestamp="20251021 15:05:55.876" level="INFO">Simulating Mouse Over on element 'xpath=//div[contains(text(),"แรกเกิด - 1 เดือน")]'.</msg>
+<status status="PASS" starttime="20251021 15:05:55.875" endtime="20251021 15:05:56.139"/>
+</kw>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>xpath=//div[contains(text(),"แรกเกิด - 1 เดือน")]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20251021 15:05:56.140" level="INFO">Clicking element 'xpath=//div[contains(text(),"แรกเกิด - 1 เดือน")]'.</msg>
+<status status="PASS" starttime="20251021 15:05:56.139" endtime="20251021 15:05:56.712"/>
+</kw>
+<status status="PASS" starttime="20251021 15:05:55.875" endtime="20251021 15:05:56.712"/>
+</kw>
+<kw name="Successful developmental" library="keywords">
+<kw name="Click Button" library="SeleniumLibrary">
+<arg>xpath=${can do button}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<msg timestamp="20251021 15:05:56.714" level="INFO">Clicking button 'xpath=//button[normalize-space(.)="ทำได้"]'.</msg>
+<msg timestamp="20251021 15:05:56.765" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-12.png"&gt;&lt;img src="selenium-screenshot-12.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg timestamp="20251021 15:05:56.765" level="FAIL">Button with locator 'xpath=//button[normalize-space(.)="ทำได้"]' not found.</msg>
+<status status="FAIL" starttime="20251021 15:05:56.713" endtime="20251021 15:05:56.767"/>
+</kw>
+<kw name="Element Text Should Be" library="SeleniumLibrary">
+<arg>xpath=${section}</arg>
+<arg>ข้อ 2 / 5</arg>
+<arg>5s</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="NOT RUN" starttime="20251021 15:05:56.767" endtime="20251021 15:05:56.767"/>
+</kw>
+<kw name="Click Button" library="SeleniumLibrary">
+<arg>xpath=${can do button}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20251021 15:05:56.767" endtime="20251021 15:05:56.767"/>
+</kw>
+<kw name="Element Text Should Be" library="SeleniumLibrary">
+<arg>xpath=${section}</arg>
+<arg>ข้อ 3 / 5</arg>
+<arg>5s</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="NOT RUN" starttime="20251021 15:05:56.767" endtime="20251021 15:05:56.767"/>
+</kw>
+<kw name="Click Button" library="SeleniumLibrary">
+<arg>xpath=${can do button}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20251021 15:05:56.767" endtime="20251021 15:05:56.767"/>
+</kw>
+<kw name="Element Text Should Be" library="SeleniumLibrary">
+<arg>xpath=${section}</arg>
+<arg>ข้อ 4 / 5</arg>
+<arg>5s</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="NOT RUN" starttime="20251021 15:05:56.767" endtime="20251021 15:05:56.767"/>
+</kw>
+<kw name="Click Button" library="SeleniumLibrary">
+<arg>xpath=${can do button}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20251021 15:05:56.767" endtime="20251021 15:05:56.767"/>
+</kw>
+<kw name="Element Text Should Be" library="SeleniumLibrary">
+<arg>xpath=${section}</arg>
+<arg>ข้อ 5 / 5</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="NOT RUN" starttime="20251021 15:05:56.767" endtime="20251021 15:05:56.767"/>
+</kw>
+<status status="FAIL" starttime="20251021 15:05:56.713" endtime="20251021 15:05:56.767"/>
+</kw>
+<kw name="Verify successful developmental assessment" library="keywords">
+<status status="NOT RUN" starttime="20251021 15:05:56.768" endtime="20251021 15:05:56.768"/>
+</kw>
+<doc>การทดสอบการประเมินพัฒนาการเด็กสำเร็จ (ช่วงอายุแรกเกิด - 1 เดือน)</doc>
+<tag>developer</tag>
+<status status="FAIL" starttime="20251021 15:05:54.371" endtime="20251021 15:05:56.768">Button with locator 'xpath=//button[normalize-space(.)="ทำได้"]' not found.</status>
+</test>
+<kw name="Close Browser" library="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" starttime="20251021 15:05:56.769" endtime="20251021 15:05:59.609"/>
+</kw>
+<status status="FAIL" starttime="20251021 15:05:47.184" endtime="20251021 15:05:59.609"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="0" fail="1" skip="0">developer</stat>
+</tag>
+<suite>
+<stat pass="0" fail="1" skip="0" id="s1" name="Developer">Developer</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

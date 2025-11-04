@@ -1,0 +1,27 @@
+1761032933574	geckodriver	INFO	Listening on 127.0.0.1:51816
+1761032936627	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "51817" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\Admin\\AppData\\Local\\Temp\\rust_mozprofilesp5YBZ"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1761032936867	Marionette	INFO	Marionette enabled
+1761032937022	Marionette	INFO	Listening on port 57001
+WebDriver BiDi listening on ws://127.0.0.1:51817
+Read port: 57001
+1761032937146	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: RSLoader: Recipe new-tab-145020250919173227-to-beta not returned from collection nimbus-secure-experiments because it contains feature newtabTrainhopAddon, which is disallowed for that collection.
+console.warn: RSLoader: Recipe new-tab-145020250919173227-to-release-143 not returned from collection nimbus-secure-experiments because it contains feature newtabTrainhopAddon, which is disallowed for that collection.
+console.warn: RSLoader: Recipe new-tab-145120251009134757-to-release not returned from collection nimbus-secure-experiments because it contains feature newtabTrainhopAddon, which is disallowed for that collection.
+console.warn: LoginRecipes: "Falling back to a synchronous message for: https://mimi-caare-project.vercel.app."
+1761032940804	Marionette	INFO	Stopped listening on port 57001
+Dynamically enable window occlusion 1
+JavaScript warning: https://mimi-caare-project.vercel.app/assets/index-D0ZEdbZa.js, line 67: Script terminated by timeout at:
+getProjectionStyles@https://mimi-caare-project.vercel.app/assets/index-D0ZEdbZa.js:67:97632
+cb@https://mimi-caare-project.vercel.app/assets/index-D0ZEdbZa.js:67:23168
+fA/this.render@https://mimi-caare-project.vercel.app/assets/index-D0ZEdbZa.js:67:107012
+g@https://mimi-caare-project.vercel.app/assets/index-D0ZEdbZa.js:67:4328
+process@https://mimi-caare-project.vercel.app/assets/index-D0ZEdbZa.js:67:4514
+w@https://mimi-caare-project.vercel.app/assets/index-D0ZEdbZa.js:67:5023
+
+console.error: "Failed to fetch https://ads.mozilla.org/v1/delete_user:" "NetworkError when attempting to fetch resource."
+console.warn: TopSitesFeed: Failed to fetch data from MARS server: NetworkError when attempting to fetch resource.
+JavaScript error: resource://services-settings/RemoteSettingsClient.sys.mjs, line 101: Error: Unknown callback

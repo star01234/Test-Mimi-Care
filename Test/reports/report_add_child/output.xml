@@ -1,0 +1,507 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 6.0 (Python 3.13.5 on win32)" generated="20250902 14:02:31.222" rpa="false" schemaversion="3">
+<suite id="s1" name="Tests" source="D:\MimiCaare-Project\Test\tests">
+<suite id="s1-s1" name="Add Child Test" source="D:\MimiCaare-Project\Test\tests\add_child_test.robot">
+<kw name="Login To Application" library="keywords" type="SETUP">
+<arg>${USERNAME}</arg>
+<arg>${PASSWORD}</arg>
+<kw name="Open Browser" library="SeleniumLibrary">
+<arg>${LOGIN_URL}</arg>
+<arg>${Browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<msg timestamp="20250902 14:02:31.395" level="INFO">Opening browser 'Firefox' to base url 'http://localhost:5173/Signin'.</msg>
+<status status="PASS" starttime="20250902 14:02:31.395" endtime="20250902 14:02:39.351"/>
+</kw>
+<kw name="Maximize Browser Window" library="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" starttime="20250902 14:02:39.351" endtime="20250902 14:02:39.622"/>
+</kw>
+<kw name="Set Selenium Speed" library="SeleniumLibrary">
+<arg>${DELAY}</arg>
+<doc>Sets the delay that is waited after each Selenium command.</doc>
+<status status="PASS" starttime="20250902 14:02:39.622" endtime="20250902 14:02:39.623"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="email-Login"]</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20250902 14:02:39.624" level="INFO">Typing text 'burit.srisawan@gmail.com' into text field 'xpath=//*[@data-testid="email-Login"]'.</msg>
+<status status="PASS" starttime="20250902 14:02:39.623" endtime="20250902 14:02:39.715"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="password-Login"]</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20250902 14:02:39.717" level="INFO">Typing text '123456' into text field 'xpath=//*[@data-testid="password-Login"]'.</msg>
+<status status="PASS" starttime="20250902 14:02:39.715" endtime="20250902 14:02:39.741"/>
+</kw>
+<kw name="Click Button" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="submit-Login"]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<msg timestamp="20250902 14:02:39.742" level="INFO">Clicking button 'xpath=//*[@data-testid="submit-Login"]'.</msg>
+<status status="PASS" starttime="20250902 14:02:39.741" endtime="20250902 14:02:40.001"/>
+</kw>
+<kw name="Wait Until Page Contains" library="SeleniumLibrary">
+<arg>MiMiCare</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" starttime="20250902 14:02:40.002" endtime="20250902 14:02:41.654"/>
+</kw>
+<status status="PASS" starttime="20250902 14:02:31.394" endtime="20250902 14:02:41.654"/>
+</kw>
+<test id="s1-s1-t1" name="TC 5001 - การเพิ่มข้อมูลเด็กสำเร็จ" line="9">
+<kw name="Navigate To Child Page" library="keywords">
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="Child-Page"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20250902 14:02:41.660" level="INFO">Clicking element 'xpath=//*[@data-testid="Child-Page"]'.</msg>
+<status status="PASS" starttime="20250902 14:02:41.660" endtime="20250902 14:02:41.929"/>
+</kw>
+<status status="PASS" starttime="20250902 14:02:41.659" endtime="20250902 14:02:41.929"/>
+</kw>
+<kw name="Add New Child Data" library="keywords">
+<arg>${FIRSTNAME}</arg>
+<arg>${LASTNAME}</arg>
+<arg>${BIRTHDATE}</arg>
+<arg>${GENDER}</arg>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="B-AddChild"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20250902 14:02:41.930" level="INFO">Clicking element 'xpath=//*[@data-testid="B-AddChild"]'.</msg>
+<status status="PASS" starttime="20250902 14:02:41.930" endtime="20250902 14:02:42.172"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="firstName-Child"]</arg>
+<arg>${firstname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20250902 14:02:42.172" level="INFO">Typing text 'buritT' into text field 'xpath=//*[@data-testid="firstName-Child"]'.</msg>
+<status status="PASS" starttime="20250902 14:02:42.172" endtime="20250902 14:02:42.240"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="lastName-Child"]</arg>
+<arg>${lastname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20250902 14:02:42.241" level="INFO">Typing text 'submitTest' into text field 'xpath=//*[@data-testid="lastName-Child"]'.</msg>
+<status status="PASS" starttime="20250902 14:02:42.241" endtime="20250902 14:02:42.272"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="birthDate-Child"]</arg>
+<arg>${birthdate}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20250902 14:02:42.273" level="INFO">Typing text '2022-07-29' into text field 'xpath=//*[@data-testid="birthDate-Child"]'.</msg>
+<status status="PASS" starttime="20250902 14:02:42.273" endtime="20250902 14:02:42.285"/>
+</kw>
+<kw name="Select From List By Label" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="gender-Child"]</arg>
+<arg>${gender}</arg>
+<doc>Selects options from selection list ``locator`` by ``labels``.</doc>
+<msg timestamp="20250902 14:02:42.286" level="INFO">Selecting options from selection list 'xpath=//*[@data-testid="gender-Child"]' by label ชาย.</msg>
+<status status="PASS" starttime="20250902 14:02:42.285" endtime="20250902 14:02:42.513"/>
+</kw>
+<kw name="Choose File" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="image-Child"]</arg>
+<arg>${CHILD IMAGE}</arg>
+<doc>Inputs the ``file_path`` into the file input field ``locator``.</doc>
+<msg timestamp="20250902 14:02:42.515" level="INFO">Sending D:\MimiCaare-Project\test\data\child.jpg to browser.</msg>
+<status status="PASS" starttime="20250902 14:02:42.514" endtime="20250902 14:02:42.527"/>
+</kw>
+<kw name="Click Button" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="submit-button"]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<msg timestamp="20250902 14:02:42.528" level="INFO">Clicking button 'xpath=//*[@data-testid="submit-button"]'.</msg>
+<status status="PASS" starttime="20250902 14:02:42.528" endtime="20250902 14:02:42.843"/>
+</kw>
+<status status="PASS" starttime="20250902 14:02:41.930" endtime="20250902 14:02:42.843"/>
+</kw>
+<kw name="Verify Child Added Successfully" library="keywords">
+<kw name="Wait Until Page Contains" library="SeleniumLibrary">
+<arg>เพิ่มข้อมูลเด็กสำเร็จ!</arg>
+<arg>timeout=15s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<msg timestamp="20250902 14:02:57.995" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-116.png"&gt;&lt;img src="selenium-screenshot-116.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg timestamp="20250902 14:02:57.995" level="FAIL">Text 'เพิ่มข้อมูลเด็กสำเร็จ!' did not appear in 15 seconds.</msg>
+<status status="FAIL" starttime="20250902 14:02:42.845" endtime="20250902 14:02:58.000"/>
+</kw>
+<kw name="Capture Page Screenshot" library="SeleniumLibrary">
+<arg>../reports/screenshot_เพิ่มเด็ก.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="NOT RUN" starttime="20250902 14:02:58.001" endtime="20250902 14:02:58.001"/>
+</kw>
+<status status="FAIL" starttime="20250902 14:02:42.844" endtime="20250902 14:02:58.001"/>
+</kw>
+<doc>การทดสอบการเพิ่มข้อมูลเด็กสำเร็จ</doc>
+<tag>add_child</tag>
+<status status="FAIL" starttime="20250902 14:02:41.654" endtime="20250902 14:02:58.002">Text 'เพิ่มข้อมูลเด็กสำเร็จ!' did not appear in 15 seconds.</status>
+</test>
+<test id="s1-s1-t2" name="TC 5002 - การเพิ่มข้อมูลเด็กไม่สำเร็จ (ไม่ใส่ชื่อ)" line="16">
+<kw name="Navigate To Child Page" library="keywords">
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="Child-Page"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20250902 14:02:58.008" level="INFO">Clicking element 'xpath=//*[@data-testid="Child-Page"]'.</msg>
+<status status="PASS" starttime="20250902 14:02:58.008" endtime="20250902 14:02:58.287"/>
+</kw>
+<status status="PASS" starttime="20250902 14:02:58.007" endtime="20250902 14:02:58.287"/>
+</kw>
+<kw name="Add New Child Data" library="keywords">
+<arg>${EMPTY}</arg>
+<arg>${LASTNAME}</arg>
+<arg>${BIRTHDATE}</arg>
+<arg>${GENDER}</arg>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="B-AddChild"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20250902 14:02:58.290" level="INFO">Clicking element 'xpath=//*[@data-testid="B-AddChild"]'.</msg>
+<status status="PASS" starttime="20250902 14:02:58.289" endtime="20250902 14:02:58.528"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="firstName-Child"]</arg>
+<arg>${firstname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20250902 14:02:58.529" level="INFO">Typing text ' ' into text field 'xpath=//*[@data-testid="firstName-Child"]'.</msg>
+<status status="PASS" starttime="20250902 14:02:58.528" endtime="20250902 14:02:58.566"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="lastName-Child"]</arg>
+<arg>${lastname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20250902 14:02:58.566" level="INFO">Typing text 'submitTest' into text field 'xpath=//*[@data-testid="lastName-Child"]'.</msg>
+<status status="PASS" starttime="20250902 14:02:58.566" endtime="20250902 14:02:58.593"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="birthDate-Child"]</arg>
+<arg>${birthdate}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20250902 14:02:58.593" level="INFO">Typing text '2022-07-29' into text field 'xpath=//*[@data-testid="birthDate-Child"]'.</msg>
+<status status="PASS" starttime="20250902 14:02:58.593" endtime="20250902 14:02:58.607"/>
+</kw>
+<kw name="Select From List By Label" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="gender-Child"]</arg>
+<arg>${gender}</arg>
+<doc>Selects options from selection list ``locator`` by ``labels``.</doc>
+<msg timestamp="20250902 14:02:58.608" level="INFO">Selecting options from selection list 'xpath=//*[@data-testid="gender-Child"]' by label ชาย.</msg>
+<status status="PASS" starttime="20250902 14:02:58.608" endtime="20250902 14:02:58.831"/>
+</kw>
+<kw name="Choose File" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="image-Child"]</arg>
+<arg>${CHILD IMAGE}</arg>
+<doc>Inputs the ``file_path`` into the file input field ``locator``.</doc>
+<msg timestamp="20250902 14:02:58.831" level="INFO">Sending D:\MimiCaare-Project\test\data\child.jpg to browser.</msg>
+<status status="PASS" starttime="20250902 14:02:58.831" endtime="20250902 14:02:58.840"/>
+</kw>
+<kw name="Click Button" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="submit-button"]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<msg timestamp="20250902 14:02:58.841" level="INFO">Clicking button 'xpath=//*[@data-testid="submit-button"]'.</msg>
+<status status="PASS" starttime="20250902 14:02:58.841" endtime="20250902 14:02:59.142"/>
+</kw>
+<status status="PASS" starttime="20250902 14:02:58.288" endtime="20250902 14:02:59.142"/>
+</kw>
+<kw name="Verify Child Not Added" library="keywords">
+<kw name="Page Should Contain" library="SeleniumLibrary">
+<arg>กรุณากรอกชื่อ</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<msg timestamp="20250902 14:02:59.153" level="INFO">Current page contains text 'กรุณากรอกชื่อ'.</msg>
+<status status="PASS" starttime="20250902 14:02:59.146" endtime="20250902 14:02:59.153"/>
+</kw>
+<kw name="Capture Page Screenshot" library="SeleniumLibrary">
+<arg>../reports/screenshot_เพิ่มเด็กไม่สำเร็จไม่ใส่ชื่อ.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<msg timestamp="20250902 14:02:59.473" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="screenshot_%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B9%80%E0%B8%94%E0%B9%87%E0%B8%81%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%A3%E0%B9%87%E0%B8%88%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%83%E0%B8%AA%E0%B9%88%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD.png"&gt;&lt;img src="screenshot_%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B9%80%E0%B8%94%E0%B9%87%E0%B8%81%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%A3%E0%B9%87%E0%B8%88%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%83%E0%B8%AA%E0%B9%88%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD.png" width="800px"&gt;&lt;/a&gt;</msg>
+<status status="PASS" starttime="20250902 14:02:59.153" endtime="20250902 14:02:59.473"/>
+</kw>
+<status status="PASS" starttime="20250902 14:02:59.146" endtime="20250902 14:02:59.473"/>
+</kw>
+<doc>การทดสอบการเพิ่มข้อมูลเด็กไม่สำเร็จเมื่อไม่ใส่ชื่อ</doc>
+<tag>add_child</tag>
+<status status="PASS" starttime="20250902 14:02:58.004" endtime="20250902 14:02:59.474"/>
+</test>
+<test id="s1-s1-t3" name="TC 5003 - การเพิ่มข้อมูลเด็กไม่สำเร็จ (ไม่เลือกเพศ)" line="23">
+<kw name="Navigate To Child Page" library="keywords">
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="Child-Page"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20250902 14:02:59.487" level="INFO">Clicking element 'xpath=//*[@data-testid="Child-Page"]'.</msg>
+<status status="PASS" starttime="20250902 14:02:59.486" endtime="20250902 14:02:59.764"/>
+</kw>
+<status status="PASS" starttime="20250902 14:02:59.486" endtime="20250902 14:02:59.764"/>
+</kw>
+<kw name="Add New Child Data Without Gender" library="keywords">
+<arg>${FIRSTNAME}</arg>
+<arg>${LASTNAME}</arg>
+<arg>${BIRTHDATE}</arg>
+<arg>${EMPTY}</arg>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="B-AddChild"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20250902 14:02:59.765" level="INFO">Clicking element 'xpath=//*[@data-testid="B-AddChild"]'.</msg>
+<status status="PASS" starttime="20250902 14:02:59.765" endtime="20250902 14:03:00.104"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="firstName-Child"]</arg>
+<arg>${firstname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20250902 14:03:00.105" level="INFO">Typing text 'buritT' into text field 'xpath=//*[@data-testid="firstName-Child"]'.</msg>
+<status status="PASS" starttime="20250902 14:03:00.104" endtime="20250902 14:03:00.140"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="lastName-Child"]</arg>
+<arg>${lastname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20250902 14:03:00.141" level="INFO">Typing text 'submitTest' into text field 'xpath=//*[@data-testid="lastName-Child"]'.</msg>
+<status status="PASS" starttime="20250902 14:03:00.140" endtime="20250902 14:03:00.165"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="birthDate-Child"]</arg>
+<arg>${birthdate}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20250902 14:03:00.165" level="INFO">Typing text '2022-07-29' into text field 'xpath=//*[@data-testid="birthDate-Child"]'.</msg>
+<status status="PASS" starttime="20250902 14:03:00.165" endtime="20250902 14:03:00.177"/>
+</kw>
+<kw name="Choose File" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="image-Child"]</arg>
+<arg>${CHILD IMAGE}</arg>
+<doc>Inputs the ``file_path`` into the file input field ``locator``.</doc>
+<msg timestamp="20250902 14:03:00.177" level="INFO">Sending D:\MimiCaare-Project\test\data\child.jpg to browser.</msg>
+<status status="PASS" starttime="20250902 14:03:00.177" endtime="20250902 14:03:00.182"/>
+</kw>
+<kw name="Click Button" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="submit-button"]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<msg timestamp="20250902 14:03:00.182" level="INFO">Clicking button 'xpath=//*[@data-testid="submit-button"]'.</msg>
+<status status="PASS" starttime="20250902 14:03:00.182" endtime="20250902 14:03:00.479"/>
+</kw>
+<status status="PASS" starttime="20250902 14:02:59.765" endtime="20250902 14:03:00.479"/>
+</kw>
+<kw name="Verify Child Not Added gender" library="keywords">
+<kw name="Page Should Contain" library="SeleniumLibrary">
+<arg>กรุณาเลือกเพศ</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<msg timestamp="20250902 14:03:00.487" level="INFO">Current page contains text 'กรุณาเลือกเพศ'.</msg>
+<status status="PASS" starttime="20250902 14:03:00.480" endtime="20250902 14:03:00.487"/>
+</kw>
+<kw name="Capture Page Screenshot" library="SeleniumLibrary">
+<arg>../reports/screenshot_เพิ่มเด็กไม่สำเร็จไม่เลือกเพศ.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<msg timestamp="20250902 14:03:00.836" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="screenshot_%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B9%80%E0%B8%94%E0%B9%87%E0%B8%81%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%A3%E0%B9%87%E0%B8%88%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%80%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%81%E0%B9%80%E0%B8%9E%E0%B8%A8.png"&gt;&lt;img src="screenshot_%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B9%80%E0%B8%94%E0%B9%87%E0%B8%81%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%A3%E0%B9%87%E0%B8%88%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%80%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%81%E0%B9%80%E0%B8%9E%E0%B8%A8.png" width="800px"&gt;&lt;/a&gt;</msg>
+<status status="PASS" starttime="20250902 14:03:00.487" endtime="20250902 14:03:00.836"/>
+</kw>
+<status status="PASS" starttime="20250902 14:03:00.480" endtime="20250902 14:03:00.837"/>
+</kw>
+<doc>การทดสอบการเพิ่มข้อมูลเด็กไม่สำเร็จเมื่อไม่เลือกเพศ</doc>
+<tag>add_child</tag>
+<status status="PASS" starttime="20250902 14:02:59.478" endtime="20250902 14:03:00.838"/>
+</test>
+<test id="s1-s1-t4" name="TC 5004 - การเพิ่มข้อมูลเด็กไม่สำเร็จ (โดยไม่อัพโหลดรูปภาพ)" line="30">
+<kw name="Navigate To Child Page" library="keywords">
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="Child-Page"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20250902 14:03:00.846" level="INFO">Clicking element 'xpath=//*[@data-testid="Child-Page"]'.</msg>
+<status status="PASS" starttime="20250902 14:03:00.845" endtime="20250902 14:03:01.124"/>
+</kw>
+<status status="PASS" starttime="20250902 14:03:00.845" endtime="20250902 14:03:01.124"/>
+</kw>
+<kw name="Add New Child Data Without Image" library="keywords">
+<arg>มนทกานต์</arg>
+<arg>คงดี</arg>
+<arg>${BIRTHDATE}</arg>
+<arg>${GENDER}</arg>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="B-AddChild"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20250902 14:03:01.126" level="INFO">Clicking element 'xpath=//*[@data-testid="B-AddChild"]'.</msg>
+<status status="PASS" starttime="20250902 14:03:01.125" endtime="20250902 14:03:01.349"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="firstName-Child"]</arg>
+<arg>${firstname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20250902 14:03:01.349" level="INFO">Typing text 'มนทกานต์' into text field 'xpath=//*[@data-testid="firstName-Child"]'.</msg>
+<status status="PASS" starttime="20250902 14:03:01.349" endtime="20250902 14:03:01.390"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="lastName-Child"]</arg>
+<arg>${lastname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20250902 14:03:01.390" level="INFO">Typing text 'คงดี' into text field 'xpath=//*[@data-testid="lastName-Child"]'.</msg>
+<status status="PASS" starttime="20250902 14:03:01.390" endtime="20250902 14:03:01.414"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="birthDate-Child"]</arg>
+<arg>${birthdate}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20250902 14:03:01.414" level="INFO">Typing text '2022-07-29' into text field 'xpath=//*[@data-testid="birthDate-Child"]'.</msg>
+<status status="PASS" starttime="20250902 14:03:01.414" endtime="20250902 14:03:01.427"/>
+</kw>
+<kw name="Select From List By Label" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="gender-Child"]</arg>
+<arg>${gender}</arg>
+<doc>Selects options from selection list ``locator`` by ``labels``.</doc>
+<msg timestamp="20250902 14:03:01.427" level="INFO">Selecting options from selection list 'xpath=//*[@data-testid="gender-Child"]' by label ชาย.</msg>
+<status status="PASS" starttime="20250902 14:03:01.427" endtime="20250902 14:03:01.650"/>
+</kw>
+<kw name="Click Button" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="submit-button"]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<msg timestamp="20250902 14:03:01.651" level="INFO">Clicking button 'xpath=//*[@data-testid="submit-button"]'.</msg>
+<status status="PASS" starttime="20250902 14:03:01.650" endtime="20250902 14:03:01.878"/>
+</kw>
+<status status="PASS" starttime="20250902 14:03:01.125" endtime="20250902 14:03:01.878"/>
+</kw>
+<kw name="Verify Child Not Added image" library="keywords">
+<kw name="Capture Page Screenshot" library="SeleniumLibrary">
+<arg>../reports/screenshot_เพิ่มเด็กไม่สำเร็จไม่อัพโหลดรูปภาพ.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<msg timestamp="20250902 14:03:01.933" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="screenshot_%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B9%80%E0%B8%94%E0%B9%87%E0%B8%81%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%A3%E0%B9%87%E0%B8%88%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%AD%E0%B8%B1%E0%B8%9E%E0%B9%82%E0%B8%AB%E0%B8%A5%E0%B8%94%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B8%A0%E0%B8%B2%E0%B8%9E.png"&gt;&lt;img src="screenshot_%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B9%80%E0%B8%94%E0%B9%87%E0%B8%81%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%A3%E0%B9%87%E0%B8%88%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%AD%E0%B8%B1%E0%B8%9E%E0%B9%82%E0%B8%AB%E0%B8%A5%E0%B8%94%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B8%A0%E0%B8%B2%E0%B8%9E.png" width="800px"&gt;&lt;/a&gt;</msg>
+<status status="PASS" starttime="20250902 14:03:01.879" endtime="20250902 14:03:01.933"/>
+</kw>
+<status status="PASS" starttime="20250902 14:03:01.879" endtime="20250902 14:03:01.933"/>
+</kw>
+<doc>การทดสอบการเพิ่มข้อมูลเด็กไม่สำเร็จเมื่อไม่อัพโหลดรูปภาพ</doc>
+<tag>add_child</tag>
+<status status="PASS" starttime="20250902 14:03:00.839" endtime="20250902 14:03:01.934"/>
+</test>
+<test id="s1-s1-t5" name="TC 5005 - การแก้ไขข้อมูลเด็กสำเร็จ" line="37">
+<kw name="Navigate To Child Page" library="keywords">
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="Child-Page"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20250902 14:03:01.937" level="INFO">Clicking element 'xpath=//*[@data-testid="Child-Page"]'.</msg>
+<status status="PASS" starttime="20250902 14:03:01.936" endtime="20250902 14:03:02.182"/>
+</kw>
+<status status="PASS" starttime="20250902 14:03:01.936" endtime="20250902 14:03:02.183"/>
+</kw>
+<kw name="Edit Child Data" library="keywords">
+<arg>${CHILD_ID}</arg>
+<arg>ปรินทร์</arg>
+<arg>ศรีษาวรรณ์</arg>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="edit-Child-${child_id}"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20250902 14:03:02.185" level="INFO">Clicking element 'xpath=//*[@data-testid="edit-Child-689c1c318f2c365dd51d67d8"]'.</msg>
+<msg timestamp="20250902 14:03:02.247" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-117.png"&gt;&lt;img src="selenium-screenshot-117.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg timestamp="20250902 14:03:02.247" level="FAIL">Element with locator 'xpath=//*[@data-testid="edit-Child-689c1c318f2c365dd51d67d8"]' not found.</msg>
+<status status="FAIL" starttime="20250902 14:03:02.184" endtime="20250902 14:03:02.249"/>
+</kw>
+<kw name="Clear Element Text" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="E_firstName-Child"]</arg>
+<doc>Clears the value of the text-input-element identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250902 14:03:02.249" endtime="20250902 14:03:02.249"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="E_firstName-Child"]</arg>
+<arg>${firstname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250902 14:03:02.249" endtime="20250902 14:03:02.249"/>
+</kw>
+<kw name="Clear Element Text" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="E_lastName-Child"]</arg>
+<doc>Clears the value of the text-input-element identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250902 14:03:02.249" endtime="20250902 14:03:02.249"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="E_lastName-Child"]</arg>
+<arg>${lastname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250902 14:03:02.249" endtime="20250902 14:03:02.249"/>
+</kw>
+<kw name="Choose File" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="E_image-Child"]</arg>
+<arg>${CHILD IMAGE}</arg>
+<doc>Inputs the ``file_path`` into the file input field ``locator``.</doc>
+<status status="NOT RUN" starttime="20250902 14:03:02.249" endtime="20250902 14:03:02.249"/>
+</kw>
+<kw name="Click Button" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="E_Submit-button"]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250902 14:03:02.249" endtime="20250902 14:03:02.249"/>
+</kw>
+<status status="FAIL" starttime="20250902 14:03:02.183" endtime="20250902 14:03:02.250"/>
+</kw>
+<kw name="Verify Child Edited Successfully" library="keywords">
+<status status="NOT RUN" starttime="20250902 14:03:02.250" endtime="20250902 14:03:02.250"/>
+</kw>
+<doc>การทดสอบการแก้ไขข้อมูลเด็กสำเร็จ</doc>
+<tag>edit_child</tag>
+<status status="FAIL" starttime="20250902 14:03:01.935" endtime="20250902 14:03:02.251">Element with locator 'xpath=//*[@data-testid="edit-Child-689c1c318f2c365dd51d67d8"]' not found.</status>
+</test>
+<test id="s1-s1-t6" name="TC 5006 - การลบข้อมูลเด็กสำเร็จ" line="44">
+<kw name="Navigate To Child Page" library="keywords">
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="Child-Page"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20250902 14:03:02.257" level="INFO">Clicking element 'xpath=//*[@data-testid="Child-Page"]'.</msg>
+<status status="PASS" starttime="20250902 14:03:02.256" endtime="20250902 14:03:02.488"/>
+</kw>
+<status status="PASS" starttime="20250902 14:03:02.256" endtime="20250902 14:03:02.488"/>
+</kw>
+<kw name="Delete Child Data" library="keywords">
+<arg>${D_child ID}</arg>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="delete-Child-${child_id}"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20250902 14:03:02.489" level="INFO">Clicking element 'xpath=//*[@data-testid="delete-Child-68b694a5afd6564ee4c57edd"]'.</msg>
+<status status="PASS" starttime="20250902 14:03:02.489" endtime="20250902 14:03:02.712"/>
+</kw>
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="delete-confirm-button"]</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20250902 14:03:02.712" endtime="20250902 14:03:02.945"/>
+</kw>
+<kw name="Scroll Element Into View" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="delete-confirm-button"]</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" starttime="20250902 14:03:02.946" endtime="20250902 14:03:03.228"/>
+</kw>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="delete-confirm-button"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20250902 14:03:03.228" level="INFO">Clicking element 'xpath=//*[@data-testid="delete-confirm-button"]'.</msg>
+<status status="PASS" starttime="20250902 14:03:03.228" endtime="20250902 14:03:03.450"/>
+</kw>
+<status status="PASS" starttime="20250902 14:03:02.488" endtime="20250902 14:03:03.450"/>
+</kw>
+<kw name="Verify Child Deleted Successfully" library="keywords">
+<kw name="Wait Until Page Contains" library="SeleniumLibrary">
+<arg>ลบข้อมูลสำเร็จ</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" starttime="20250902 14:03:03.451" endtime="20250902 14:03:03.455"/>
+</kw>
+<kw name="Capture Page Screenshot" library="SeleniumLibrary">
+<arg>../reports/screenshot_ลบเด็ก.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<msg timestamp="20250902 14:03:03.539" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="screenshot_%E0%B8%A5%E0%B8%9A%E0%B9%80%E0%B8%94%E0%B9%87%E0%B8%81.png"&gt;&lt;img src="screenshot_%E0%B8%A5%E0%B8%9A%E0%B9%80%E0%B8%94%E0%B9%87%E0%B8%81.png" width="800px"&gt;&lt;/a&gt;</msg>
+<status status="PASS" starttime="20250902 14:03:03.456" endtime="20250902 14:03:03.540"/>
+</kw>
+<status status="PASS" starttime="20250902 14:03:03.451" endtime="20250902 14:03:03.540"/>
+</kw>
+<doc>การทดสอบการลบข้อมูลเด็กสำเร็จ</doc>
+<tag>delete_child</tag>
+<status status="PASS" starttime="20250902 14:03:02.252" endtime="20250902 14:03:03.541"/>
+</test>
+<kw name="Close Browser" library="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" starttime="20250902 14:03:03.542" endtime="20250902 14:03:06.430"/>
+</kw>
+<status status="FAIL" starttime="20250902 14:02:31.245" endtime="20250902 14:03:06.431"/>
+</suite>
+<status status="FAIL" starttime="20250902 14:02:31.223" endtime="20250902 14:03:06.434"/>
+</suite>
+<statistics>
+<total>
+<stat pass="4" fail="2" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="3" fail="1" skip="0">add_child</stat>
+<stat pass="1" fail="0" skip="0">delete_child</stat>
+<stat pass="0" fail="1" skip="0">edit_child</stat>
+</tag>
+<suite>
+<stat pass="4" fail="2" skip="0" id="s1" name="Tests">Tests</stat>
+<stat pass="4" fail="2" skip="0" id="s1-s1" name="Add Child Test">Tests.Add Child Test</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

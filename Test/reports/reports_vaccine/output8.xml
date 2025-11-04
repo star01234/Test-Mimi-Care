@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 6.0 (Python 3.13.5 on win32)" generated="20251011 05:25:26.549" rpa="false" schemaversion="3">
+<suite id="s1" name="Vaccine Test" source="D:\test-Project\Test\tests\vaccine_test.robot">
+<kw name="Login To Application" library="keywords" type="SETUP">
+<arg>${USERNAME}</arg>
+<arg>${PASSWORD}</arg>
+<kw name="Open Browser" library="SeleniumLibrary">
+<arg>${LOGIN_URL}</arg>
+<arg>${Browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<msg timestamp="20251011 05:25:26.752" level="INFO">Opening browser 'Firefox' to base url 'https://mimi-caare-project.vercel.app/Signin'.</msg>
+<status status="PASS" starttime="20251011 05:25:26.751" endtime="20251011 05:25:33.218"/>
+</kw>
+<kw name="Maximize Browser Window" library="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" starttime="20251011 05:25:33.218" endtime="20251011 05:25:33.478"/>
+</kw>
+<kw name="Set Selenium Speed" library="SeleniumLibrary">
+<arg>${DELAY}</arg>
+<doc>Sets the delay that is waited after each Selenium command.</doc>
+<status status="PASS" starttime="20251011 05:25:33.478" endtime="20251011 05:25:33.479"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>xpath=//*[@id="SI-01"]</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20251011 05:25:33.479" level="INFO">Typing text 'burit.srisawan@gmail.com' into text field 'xpath=//*[@id="SI-01"]'.</msg>
+<status status="PASS" starttime="20251011 05:25:33.479" endtime="20251011 05:25:33.581"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>xpath=//*[@id="SI-02"]</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20251011 05:25:33.581" level="INFO">Typing text '123456' into text field 'xpath=//*[@id="SI-02"]'.</msg>
+<status status="PASS" starttime="20251011 05:25:33.581" endtime="20251011 05:25:33.603"/>
+</kw>
+<kw name="Click Button" library="SeleniumLibrary">
+<arg>xpath=//*[@id="root"]/div/main/div/div/div[1]/form/button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<msg timestamp="20251011 05:25:33.604" level="INFO">Clicking button 'xpath=//*[@id="root"]/div/main/div/div/div[1]/form/button'.</msg>
+<status status="PASS" starttime="20251011 05:25:33.603" endtime="20251011 05:25:33.842"/>
+</kw>
+<kw name="Wait Until Page Contains" library="SeleniumLibrary">
+<arg>MiMiCare</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" starttime="20251011 05:25:33.842" endtime="20251011 05:25:34.254"/>
+</kw>
+<status status="PASS" starttime="20251011 05:25:26.751" endtime="20251011 05:25:34.255"/>
+</kw>
+<test id="s1-t1" name="TC 6008 - การลบข้อมูลวัคซีนเพิ่มเติมสำเร็จ" line="68">
+<kw name="Navigate To Vaccine Page" library="keywords">
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="Vaccine-Page"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20251011 05:25:34.264" level="INFO">Clicking element 'xpath=//*[@data-testid="Vaccine-Page"]'.</msg>
+<status status="PASS" starttime="20251011 05:25:34.263" endtime="20251011 05:25:34.646"/>
+</kw>
+<kw name="Wait Until Page Contains" library="SeleniumLibrary">
+<arg>วัคซีนที่เด็กควรได้รับ</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" starttime="20251011 05:25:34.646" endtime="20251011 05:25:34.650"/>
+</kw>
+<status status="PASS" starttime="20251011 05:25:34.263" endtime="20251011 05:25:34.650"/>
+</kw>
+<kw name="Select No Standard Vaccines" library="keywords">
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>xpath=${dropdown-hover}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20251011 05:25:34.651" endtime="20251011 05:25:34.663"/>
+</kw>
+<kw name="Mouse Over" library="SeleniumLibrary">
+<arg>xpath=${dropdown-hover}</arg>
+<doc>Simulates hovering the mouse over the element ``locator``.</doc>
+<msg timestamp="20251011 05:25:34.664" level="INFO">Simulating Mouse Over on element 'xpath=//*[@id="root"]/div/main/div/div/div/div[1]'.</msg>
+<status status="PASS" starttime="20251011 05:25:34.663" endtime="20251011 05:25:34.933"/>
+</kw>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>xpath=${NoStandardVaccines}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20251011 05:25:34.934" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/main/div/div/div[1]/div[1]/ul/li/a'.</msg>
+<status status="PASS" starttime="20251011 05:25:34.933" endtime="20251011 05:25:35.171"/>
+</kw>
+<status status="PASS" starttime="20251011 05:25:34.650" endtime="20251011 05:25:35.171"/>
+</kw>
+<kw name="Select Child" library="keywords">
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>xpath=${dropdown-child}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20251011 05:25:35.172" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/main/div/div/div/div[2]'.</msg>
+<status status="PASS" starttime="20251011 05:25:35.172" endtime="20251011 05:25:35.395"/>
+</kw>
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>xpath=${namedropdown-child}</arg>
+<arg>5s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20251011 05:25:35.395" endtime="20251011 05:25:35.410"/>
+</kw>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>xpath=${namedropdown-child}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20251011 05:25:35.412" level="INFO">Clicking element 'xpath=//*[@id="root"]/div/main/div/div/div/div[2]/ul/li[1]/a'.</msg>
+<status status="PASS" starttime="20251011 05:25:35.411" endtime="20251011 05:25:35.644"/>
+</kw>
+<status status="PASS" starttime="20251011 05:25:35.172" endtime="20251011 05:25:35.645"/>
+</kw>
+<kw name="Delete Additional Vaccine Data" library="keywords">
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>xpath=//*[@data-testid="delete-btn-68e987992f3275d81c2d650e"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20251011 05:25:35.646" level="INFO">Clicking element 'xpath=//*[@data-testid="delete-btn-68e987992f3275d81c2d650e"]'.</msg>
+<status status="PASS" starttime="20251011 05:25:35.645" endtime="20251011 05:25:35.880"/>
+</kw>
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>xpath=${delete-confirm-button-edit}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20251011 05:25:35.881" endtime="20251011 05:25:36.128"/>
+</kw>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>xpath=${delete-confirm-button-edit}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20251011 05:25:36.129" level="INFO">Clicking element 'xpath=//*[@id="1"]/div[2]/div/button[1]'.</msg>
+<status status="PASS" starttime="20251011 05:25:36.128" endtime="20251011 05:25:36.349"/>
+</kw>
+<status status="PASS" starttime="20251011 05:25:35.645" endtime="20251011 05:25:36.350"/>
+</kw>
+<kw name="Verify Additional Vaccine Deleted Successfully" library="keywords">
+<kw name="Wait Until Page Contains" library="SeleniumLibrary">
+<arg>ลบข้อมูลวัคซีนสำเร็จ</arg>
+<arg>5s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" starttime="20251011 05:25:36.351" endtime="20251011 05:25:36.357"/>
+</kw>
+<kw name="Capture Page Screenshot" library="SeleniumLibrary">
+<arg>../reports_vaccine/screenshot_ลบวัคซีนเพิ่มเติม.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<msg timestamp="20251011 05:25:36.414" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="screenshot_%E0%B8%A5%E0%B8%9A%E0%B8%A7%E0%B8%B1%E0%B8%84%E0%B8%8B%E0%B8%B5%E0%B8%99%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B9%80%E0%B8%95%E0%B8%B4%E0%B8%A1.png"&gt;&lt;img src="screenshot_%E0%B8%A5%E0%B8%9A%E0%B8%A7%E0%B8%B1%E0%B8%84%E0%B8%8B%E0%B8%B5%E0%B8%99%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B9%80%E0%B8%95%E0%B8%B4%E0%B8%A1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<status status="PASS" starttime="20251011 05:25:36.357" endtime="20251011 05:25:36.415"/>
+</kw>
+<status status="PASS" starttime="20251011 05:25:36.350" endtime="20251011 05:25:36.415"/>
+</kw>
+<doc>การลบข้อมูลวัคซีนเพิ่มเติมสำเร็จ</doc>
+<tag>delete_custom_vaccine</tag>
+<status status="PASS" starttime="20251011 05:25:34.255" endtime="20251011 05:25:36.416"/>
+</test>
+<kw name="Close Browser" library="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" starttime="20251011 05:25:36.417" endtime="20251011 05:25:39.270"/>
+</kw>
+<status status="PASS" starttime="20251011 05:25:26.551" endtime="20251011 05:25:39.270"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="1" fail="0" skip="0">delete_custom_vaccine</stat>
+</tag>
+<suite>
+<stat pass="1" fail="0" skip="0" id="s1" name="Vaccine Test">Vaccine Test</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
